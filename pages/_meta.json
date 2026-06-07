@@ -1,0 +1,11 @@
+{
+  "index": "Introduction",
+  "getting-started": "Getting Started",
+  "api-reference": "API Reference",
+  "invoices": "Invoices",
+  "hosted-checkout": "Hosted Checkout",
+  "webhooks": "Webhooks",
+  "lightning": "Lightning Payments",
+  "xpub-address-derivation": "XPUB Address Derivation",
+  "sandbox": "Sandbox Testing"
+}
